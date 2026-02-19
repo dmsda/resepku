@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  favorites.html — Saved Favorites Page for ResepKu
+  ============================================================
+  Features:
+    - Displays all saved favorite recipes from localStorage
+    - Remove individual favorites
+    - Persists across page reloads
+    - Empty state with CTA to browse recipes
+  ============================================================
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="View and manage your saved favorite recipes. Your favorites persist even after refreshing the page." />
+    <meta name="author" content="ResepKu" />
+    <meta name="theme-color" content="#d97706" />
+    <title>My Favorites — ResepKu</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body data-page="favorites">
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="siteHeader" role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="ResepKu Home">
+                <span class="logo-icon">🍳</span>
+                <span>ResepKu</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                    <li><a href="favorites.html" class="nav-link">Favorites</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="darkModeToggle" aria-label="Switch to dark mode">
+                    <i class="icon-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== MAIN ===================== -->
+    <main>
+        <div class="container" style="padding-top: var(--space-8); padding-bottom: var(--space-20);">
+            <!-- Page Header -->
+            <div class="fav-header">
+                <div>
+                    <h1 style="font-size: var(--text-3xl); font-weight: 800; letter-spacing: var(--tracking-tight);">My
+                        Favorites</h1>
+                    <p class="fav-count">You have <strong id="favCount">0</strong> saved recipe(s)</p>
+                </div>
+                <a href="recipes.html" class="btn btn-outline">Browse More Recipes</a>
+            </div>
+
+            <!-- Favorites Grid -->
+            <div class="recipes-grid" id="favoritesGrid" role="list">
+                <!-- Populated by main.js -->
+            </div>
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍳</span>
+                        <span>ResepKu</span>
+                    </a>
+                    <p class="footer-desc">
+                        Your go-to recipe companion. Discover, save, and cook
+                        delicious meals from around the world.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="favorites.html">Favorites</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="recipes.html?category=Chicken">Chicken</a></li>
+                        <li><a href="recipes.html?category=Seafood">Seafood</a></li>
+                        <li><a href="recipes.html?category=Dessert">Dessert</a></li>
+                        <li><a href="recipes.html?category=Vegetarian">Vegetarian</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ResepKu. Powered by <a href="https://www.themealdb.com/" target="_blank"
+                        rel="noopener">TheMealDB</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

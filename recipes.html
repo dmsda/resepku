@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  recipes.html — Recipe List Page for ResepKu
+  ============================================================
+  Features:
+    - Live search by recipe name
+    - Filter by category and area (country)
+    - Responsive recipe card grid
+    - Skeleton loading states
+    - Favorite toggle on each card
+  ============================================================
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Browse and search hundreds of recipes. Filter by category or cuisine to find the perfect meal." />
+    <meta name="keywords" content="recipe search, filter recipes, meal categories, world cuisines, cooking" />
+    <meta name="author" content="ResepKu" />
+    <meta name="theme-color" content="#d97706" />
+    <title>Browse Recipes — ResepKu</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body data-page="recipes">
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="siteHeader" role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="ResepKu Home">
+                <span class="logo-icon">🍳</span>
+                <span>ResepKu</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                    <li><a href="favorites.html" class="nav-link">Favorites</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="darkModeToggle" aria-label="Switch to dark mode">
+                    <i class="icon-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== MAIN ===================== -->
+    <main>
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <h1>Browse Recipes</h1>
+                <p>Search by name, or filter by category and cuisine</p>
+            </div>
+        </div>
+
+        <div class="container" style="padding-bottom: var(--space-20);">
+            <!-- Filters -->
+            <div class="filters-bar" role="search" aria-label="Recipe search and filters">
+                <div class="search-wrapper">
+                    <span class="search-icon" aria-hidden="true">🔍</span>
+                    <input type="search" id="recipeSearch" class="search-input"
+                        placeholder="Search recipes… (e.g. pasta, chicken, cake)" aria-label="Search recipes by name"
+                        autocomplete="off" />
+                </div>
+                <select id="categoryFilter" class="filter-select" aria-label="Filter by category">
+                    <option value="">All Categories</option>
+                </select>
+                <select id="areaFilter" class="filter-select" aria-label="Filter by area">
+                    <option value="">All Cuisines</option>
+                </select>
+            </div>
+
+            <!-- Results Info -->
+            <p class="results-info" id="resultsInfo" aria-live="polite">Loading recipes...</p>
+
+            <!-- Recipes Grid -->
+            <div class="recipes-grid" id="recipesGrid" role="list">
+                <!-- Populated by main.js -->
+            </div>
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍳</span>
+                        <span>ResepKu</span>
+                    </a>
+                    <p class="footer-desc">
+                        Your go-to recipe companion. Discover, save, and cook
+                        delicious meals from around the world.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="favorites.html">Favorites</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="recipes.html?category=Chicken">Chicken</a></li>
+                        <li><a href="recipes.html?category=Seafood">Seafood</a></li>
+                        <li><a href="recipes.html?category=Dessert">Dessert</a></li>
+                        <li><a href="recipes.html?category=Vegetarian">Vegetarian</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Cuisines</h4>
+                    <ul>
+                        <li><a href="recipes.html?area=Italian">Italian</a></li>
+                        <li><a href="recipes.html?area=Japanese">Japanese</a></li>
+                        <li><a href="recipes.html?area=Mexican">Mexican</a></li>
+                        <li><a href="recipes.html?area=Indian">Indian</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ResepKu. Powered by <a href="https://www.themealdb.com/" target="_blank"
+                        rel="noopener">TheMealDB</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

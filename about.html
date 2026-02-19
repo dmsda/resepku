@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  about.html — About / Info Page for ResepKu
+  ============================================================
+  Features:
+    - Project intro & mission
+    - Feature highlights grid
+    - API credit section
+    - Tech stack section
+    - Footer with navigation
+  ============================================================
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Learn about ResepKu — a free recipe discovery website powered by TheMealDB API. Explore features, mission, and how the site works." />
+    <meta name="author" content="ResepKu" />
+    <meta name="theme-color" content="#d97706" />
+    <title>About — ResepKu</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body data-page="about">
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="siteHeader" role="banner">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="ResepKu Home">
+                <span class="logo-icon">🍳</span>
+                <span>ResepKu</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                    <li><a href="favorites.html" class="nav-link">Favorites</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="darkModeToggle" aria-label="Switch to dark mode">
+                    <i class="icon-moon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== MAIN ===================== -->
+    <main>
+        <!-- About Hero -->
+        <section class="about-hero" aria-labelledby="aboutTitle">
+            <div class="container">
+                <h1 id="aboutTitle">About ResepKu</h1>
+                <p>
+                    A free, open-source recipe discovery website built with love.
+                    Explore thousands of recipes from around the world — no sign-up required.
+                </p>
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section class="section animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Mission</h2>
+                    <p class="section-subtitle">
+                        We believe great food should be accessible to everyone. ResepKu
+                        makes it easy to discover, learn, and cook recipes from any
+                        cuisine — for free, without ads, and without an account.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Grid -->
+        <section class="section animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What You Can Do</h2>
+                </div>
+                <div class="about-features">
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">🔍</div>
+                        <h3>Smart Search</h3>
+                        <p>Find any recipe instantly by typing a name or keyword.
+                            Our live search updates as you type, so you'll find what
+                            you're looking for in seconds.</p>
+                    </div>
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">🏷️</div>
+                        <h3>Filter & Browse</h3>
+                        <p>Browse recipes by food category (like Dessert or Seafood)
+                            or by country of origin (like Italian or Japanese).
+                            Mix and match to discover new flavours.</p>
+                    </div>
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">❤️</div>
+                        <h3>Save Favorites</h3>
+                        <p>Found something you love? Save it to your favorites with
+                            one click. Your favorites are stored locally in your
+                            browser — no account needed.</p>
+                    </div>
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">📱</div>
+                        <h3>Mobile Friendly</h3>
+                        <p>ResepKu works beautifully on phones, tablets, and desktops.
+                            Take it to the kitchen with you — the layout adapts
+                            perfectly to any screen size.</p>
+                    </div>
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">🌙</div>
+                        <h3>Dark Mode</h3>
+                        <p>Easy on the eyes during late-night cooking sessions.
+                            Toggle dark mode with a single click — your preference
+                            is saved automatically.</p>
+                    </div>
+                    <div class="about-feature animate-on-scroll">
+                        <div class="about-feature-icon">🎬</div>
+                        <h3>Video Tutorials</h3>
+                        <p>Many recipes include embedded YouTube video tutorials,
+                            so you can watch and cook along at the same time.
+                            It's like having a personal chef.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- API Credit -->
+        <section class="section animate-on-scroll">
+            <div class="container">
+                <div class="about-api">
+                    <h2>Powered by TheMealDB</h2>
+                    <p>
+                        All recipe data is provided by
+                        <a href="https://www.themealdb.com/" target="_blank" rel="noopener">TheMealDB</a>
+                        — a free, open database of recipes from around the world.
+                        We're grateful for their incredible API.
+                    </p>
+                    <a href="https://www.themealdb.com/" target="_blank" rel="noopener" class="btn btn-primary">
+                        Visit TheMealDB
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack -->
+        <section class="section animate-on-scroll">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Built With</h2>
+                    <p class="section-subtitle">
+                        Pure HTML, CSS, and JavaScript — no frameworks, no build steps.
+                        Just open the files and it works.
+                    </p>
+                </div>
+                <div class="about-features" style="max-width: 720px; margin: 0 auto;">
+                    <div class="about-feature">
+                        <div class="about-feature-icon">📄</div>
+                        <h3>HTML5</h3>
+                        <p>Semantic, accessible markup with proper ARIA labels and SEO meta tags.</p>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon">🎨</div>
+                        <h3>Modern CSS</h3>
+                        <p>Custom properties, CSS Grid, Flexbox, smooth animations, and mobile-first responsive design.
+                        </p>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon">⚡</div>
+                        <h3>Vanilla JavaScript</h3>
+                        <p>Clean, modular code using modern ES6+ features. No dependencies, just native browser APIs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🍳</span>
+                        <span>ResepKu</span>
+                    </a>
+                    <p class="footer-desc">
+                        Your go-to recipe companion. Discover, save, and cook
+                        delicious meals from around the world.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="favorites.html">Favorites</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="recipes.html?category=Chicken">Chicken</a></li>
+                        <li><a href="recipes.html?category=Seafood">Seafood</a></li>
+                        <li><a href="recipes.html?category=Dessert">Dessert</a></li>
+                        <li><a href="recipes.html?category=Vegetarian">Vegetarian</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ResepKu. Powered by <a href="https://www.themealdb.com/" target="_blank"
+                        rel="noopener">TheMealDB</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
